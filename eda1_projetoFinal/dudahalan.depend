@@ -1,0 +1,57 @@
+# depslib dependency file v1.0
+1749159259 source:c:\users\cliente\onedrive\documentos\estudos_c\dudahalan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1749158432 source:c:\users\cliente\onedrive\documentos\estudos_c\dudahalan\projetofinal.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1749158965 c:\users\cliente\onedrive\documentos\estudos_c\dudahalan\projetofinal.h
+
+1749182252 source:c:\users\cliente\onedrive\documentos\estudos_c\projetofinal_duda_halan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1750128483 c:\users\cliente\onedrive\documentos\estudos_c\projetofinal_duda_halan\projetofinal.h
+
+1750128483 source:c:\users\cliente\onedrive\documentos\estudos_c\projetofinal_duda_halan\projetofinal.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1750187088 source:c:\users\aluno\downloads\projetofinal_duda_halan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1750187745 c:\users\aluno\downloads\projetofinal_duda_halan\projetofinal.h
+
+1750187745 source:c:\users\aluno\downloads\projetofinal_duda_halan\projetofinal.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1750899099 source:g:\meu drive\atividades ifsp\semestre3\estrutura_de_dados\projetofinal_duda_halan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
+1750899096 g:\meu drive\atividades ifsp\semestre3\estrutura_de_dados\projetofinal_duda_halan\projetofinal.h
+
+1750899100 source:g:\meu drive\atividades ifsp\semestre3\estrutura_de_dados\projetofinal_duda_halan\projetofinal.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"projetoFinal.h"
+
